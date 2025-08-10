@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1 forma de crear objetos</title>
+</head>
+<body>
+    <script>
+        function Empleados (nombre,apellido,edad,cargo){
+            this.nombre =nombre;
+            this.apellido = apellido;
+            this.edad=edad,
+            this.cargo =cargo,
+            this.presentarse = function (){
+                console.log(`Hola mi nombre es: ${this.nombre} ${this.apellido} tengo ${this.edad} y actualmente tengo el cargo de: ${this.cargo}`)
+            }
+        }
+
+        let empleado1= new Empleados("carlos","Mira",21, "analista de soporte");
+        let empleado2 = new Empleados("Jhon","Perez",45,"Analista de ciberseguridad");
+    </script>
+</body>
+</html>
